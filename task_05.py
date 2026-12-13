@@ -3,9 +3,9 @@
 #  TASK 05: Dictionaries & Sets (Session 05)
 # ============================================================
 #
-#  Name            : ____________________
-#  GitHub username : ____________________
-#  Date            : 13 December 2026
+#  Name            : ______Anum Mehar______________
+#  GitHub username : ___anummehar11320-coder_________________
+#  Date            : 4 December 2026
 #
 #  ⚠ BEFORE YOU START
 #  Practise the Session 05 examples and the Week 3 Reference
